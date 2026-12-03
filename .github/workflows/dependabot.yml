@@ -24,4 +24,4 @@ jobs:
           persist-credentials: false
 
       - name: PlatformIO Dependency Updater
-        uses: VIPnytt/platformio-dependency-updater@444b096fd08af449278caa068bf11ddd8d26aa7f # v1.1.1
+        uses: VIPnytt/platformio-dependency-updater@4deab51b24eda34a55a924c9260341bf455a0540 # v1.2.0
