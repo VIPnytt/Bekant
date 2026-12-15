@@ -23,7 +23,7 @@ jobs:
           persist-credentials: false
 
       - name: Clang format
-        uses: cpp-linter/cpp-linter-action@f00129419240baeb5d34e89d087f5f013514b309 # v2.24.2
+        uses: cpp-linter/cpp-linter-action@c32c6e4d985df825782c47932a09537e8b3dce34 # v2.24.3
         id: format
         with:
           files-changed-only: false
@@ -98,7 +98,7 @@ jobs:
           uv run --only-group platformio pio run -t compiledb -e "$PIO_ENVIRONMENT"
 
       - name: Clang tidy
-        uses: cpp-linter/cpp-linter-action@f00129419240baeb5d34e89d087f5f013514b309 # v2.24.2
+        uses: cpp-linter/cpp-linter-action@c32c6e4d985df825782c47932a09537e8b3dce34 # v2.24.3
         id: tidy
         with:
           file-annotations: false
